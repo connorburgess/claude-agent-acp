@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.117.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.116.0...v0.117.0) (2026-12-10)
+
+
+### Features
+
+* offer every model of a gateway listing with x_air (IJAI-7611) ([#1750](https://github.com/agentclientprotocol/claude-agent-acp/issues/1750)) ([3c7a142](https://github.com/agentclientprotocol/claude-agent-acp/commit/3c7a142793731741f773868fdc7f7dfa11501a0f))
+
+
+### Bug Fixes
+
+* keep an AIR subagent that waits on its own background task in one session ([#1795](https://github.com/agentclientprotocol/claude-agent-acp/issues/1795)) ([06f79a8](https://github.com/agentclientprotocol/claude-agent-acp/commit/06f79a8516c2b17ed8c4c4036a317e2c4ede920c))
+
 ## [0.116.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.115.1...v0.116.0) (2026-12-08)
 
 
